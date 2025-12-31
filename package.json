@@ -1,19 +1,10 @@
 {
-  "name": "job-hunt-extention",
-  "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "name": "job-hunt",
+  "private": true,
+  "workspaces": [
+    "apps/backend"
+  ],
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
-     "start": "node index.js"
-  },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "dependencies": {
-    "cors": "^2.8.5",
-    "dotenv": "^17.2.3",
-    "express": "^5.2.1",
-    "resend": "^6.6.0"
+    "dev:backend": "npm --workspace apps/backend run dev"
   }
 }
